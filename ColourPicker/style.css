@@ -1,0 +1,100 @@
+
+/* colorPicker */
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.box{
+    width: 500px;
+    height: 250px;
+    border: 2px solid black;
+}
+
+button{
+    padding: 10px;
+    width: 80px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.red{
+    background-color: rgba(255, 0, 0, 0.993);
+    border: none;
+    border-radius: 5px;
+    font-weight: bolder;
+}
+
+.blue{
+    background-color: blue;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+}
+
+.red{
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+     color: white;
+}
+
+.yellow{
+    background-color: yellow;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    /* color: white; */
+}
+
+.green{
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+}
+
+
+.magenta{
+    background-color: magenta;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+}
+
+
+.green{
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+}
+
+
+.pink{
+    background-color: rgb(255, 135, 155);
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+
+
+/* randomColor */
+.randomColor{
+    background-color: rgb(32, 255, 144);
+    border: none;
+    width: 200px;
+    height: 50px;
+    border-radius: 10px;
+    font-weight: bold;
+    padding: 5px;
+}
